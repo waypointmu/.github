@@ -4,14 +4,20 @@
 
 # WaypointMU
 
-**WaypointMU** is a fully capable GMCP MU\* client, available as:
+**Keep your session. Take it anywhere.**
 
-- **TUI:** a terminal client that feels like TinyFugue, with 24-bit color.
-- **GUI:** a desktop client.
-- **Relay:** a waypoint server that runs remotely and connects the TUI and GUI to your MU\*.
+WaypointMU is a MU\* client that feels like TinyFugue and runs like it belongs in 2027. Use it in your terminal, in a desktop window, or on a server that stays connected when you don't.
 
-Scripting works in TF, Lua and JavaScript. It's about 99% compatible with TinyFugue.
+- **[wpmu](https://github.com/waypointmu/wpmu)**: a terminal client with a TinyFugue feel and 24-bit color.
+- **[WaypointMU Client](https://github.com/waypointmu/waypointmu-client)**: a desktop app that connects to a relay or to a local session.
+- **Relay mode**: run `wpmu --headless` in tmux or screen on a server. Your connections stay up, and any device can attach. Detach and reattach as often as you like.
 
-> *Relay Beacon.* Stay connected, wherever you are.
+**Scripting in three languages.** TinyFugue, Lua 5.1 with Mudlet package support, and JavaScript, all on one shared API. Scripts behave the same in the terminal and the desktop app.
 
-Visit [waypointmu.net](https://waypointmu.net) for downloads and docs. Releases are on this org's GitHub Releases page.
+**Modern protocols.** GMCP, MSDP, MSSP, MCCP2, MXP, Pueblo, and TLS, with clickable links and game-driven screens through CMCP 0.2.
+
+**Safe by default.** Scripts and packages run in a sandbox. Anything beyond it asks first. Packages are signed and checked before install, via the [package registry](https://github.com/waypointmu/waypointmu-packages).
+
+**Download:** macOS, Linux, and Windows, from [waypointmu.net](https://waypointmu.net) and the [releases page](https://github.com/waypointmu/wpmu/releases).
+
+Engine: [waypointmu](https://github.com/waypointmu/waypointmu).
