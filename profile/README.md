@@ -16,6 +16,8 @@ WaypointMU is a MU\* client that feels like TinyFugue and runs like it belongs i
 
 **Modern protocols.** GMCP, MSDP, MSSP, MCCP2, MXP, Pueblo, and TLS, with clickable links and game-driven screens through CMCP 0.2.
 
+**Coming soon: a package IDE.** Write, test, and build packages for the WaypointMU client in one place.
+
 **Safe by default.** Scripts and packages run in a sandbox. Anything beyond it asks first. Packages are signed and checked before install, via the [package registry](https://github.com/waypointmu/waypointmu-packages).
 
 **Download:** macOS, Linux, and Windows, from [waypointmu.net](https://waypointmu.net) and the [releases page](https://github.com/waypointmu/wpmu/releases).
